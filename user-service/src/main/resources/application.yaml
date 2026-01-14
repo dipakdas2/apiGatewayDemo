@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: user-service
+
+server:
+  port: 8051
+
+logging:
+  level:
+    org.springframework.web: DEBUG
+    com.example.user_service: DEBUG

@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: order-service
+
+server:
+  port: 8052
+
+logging:
+  level:
+    org.springframework.web: DEBUG
+    com.example.order_service: DEBUG
